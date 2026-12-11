@@ -1,0 +1,27 @@
+[
+ {
+  "shape": "Feature Stack",
+  "theme": "specimen",
+  "axes": "light/high-contrast-serif/cool",
+  "hero": "Stage",
+  "nav": "masthead",
+  "footer": "letter close",
+  "imagery": "photographs, owner 7, natural",
+  "photos": [],
+  "entry": "index.html",
+  "sections": [
+   "hero",
+   "feature-stack",
+   "rows",
+   "split",
+   "switcher-band",
+   "split-close",
+   "footer"
+  ],
+  "signature": "the real counter with prices off the shop tags",
+  "waived": [],
+  "prompt": "Hanis Backstube Bäckerei-Café Website",
+  "date": "2026-12-11",
+  "mode": "build"
+ }
+]
