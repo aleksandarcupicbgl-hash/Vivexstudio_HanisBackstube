@@ -1,6 +1,6 @@
 /* Hallmark · shape: Feature Stack · genre: editorial · theme: Specimen (deal 1/3, seed ckerei-caf-hanis-backstube-seit-6915·f91ebf9b·2026-12-11·r0) · job: visit · draw: 507aae
  * hero: Stage · nav: masthead · footer: letter close · imagery: photographs, the owner's own 7, natural · signature: the real counter photographed, its prices read off the shop's own tags
- * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+ * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · copy: verbatim (the three Google reviews, supplied by the user) · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: P, a bakery page argues little; it argues with prices, every one off the shop's own tags, set as a menu instead of adjectives */
 /* Hallmark · finish-review: subagent · 7 findings · 5 resolved (maps city, crops, hero spacing, menu track, two heads) · 2 answered: "über 160 Backwaren" and "mit viel Liebe, euer Hanis-Team" are the shop's own chalkboard words; the four-panel rhythm is the Feature Stack's pace */
 @import url("./tokens.css");
@@ -9,6 +9,10 @@
 :root {
   --mast-height: 72px;
   --photo-max: 720px;
+  /* Google's own brand colours, only on the review attribution */
+  --color-google-blue: oklch(62.9% 0.19 259.8); --color-google-red: oklch(62.8% 0.209 28.9);
+  --color-google-yellow: oklch(84.5% 0.17 84.6); --color-google-green: oklch(64.8% 0.151 151.5);
+  --color-star: var(--color-google-yellow);
 }
 
 /* ---------- skip link ---------- */
@@ -43,7 +47,8 @@ figure { margin: 0; }
 .mast__links { display: flex; gap: var(--space-lg); font-size: var(--text-sm); }
 .mast__links a, .mast__action { color: var(--color-ink); text-decoration: none; padding-block: var(--space-xs); }
 .mast__links a:hover, .mast__action:hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
-.mast__mark { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-size: var(--text-xl); letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; white-space: nowrap; }
+.mast__mark { display: block; color: var(--color-ink); text-decoration: none; padding-block: var(--space-xs); }
+.logo { display: block; height: 46px; width: auto; aspect-ratio: 5280 / 645; }
 .mast__action { justify-self: end; font-size: var(--text-sm); font-weight: 500; }
 
 /* ---------- hero: Stage ---------- */
@@ -120,8 +125,23 @@ figure { margin: 0; }
 .drinks thead .num { font-family: var(--font-body); }
 .coffee__note { font-size: var(--text-sm); color: var(--color-paper-3); }
 
+/* ---------- Google reviews ---------- */
+.reviews { padding-block: var(--section-gap) var(--space-xl); }
+.reviews__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-lg); margin-bottom: var(--space-2xl); }
+.reviews__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
+.review { border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-lg); }
+.review figure { display: grid; gap: var(--space-md); height: 100%; grid-template-rows: auto auto 1fr auto; }
+.review__source { display: flex; align-items: center; gap: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
+.g-logo { width: 20px; height: 20px; flex-shrink: 0; }
+.g-red { fill: var(--color-google-red); } .g-yellow { fill: var(--color-google-yellow); } .g-blue { fill: var(--color-google-blue); } .g-green { fill: var(--color-google-green); }
+.stars { display: flex; gap: var(--space-3xs); }
+.stars svg { width: 20px; height: 20px; fill: var(--color-star); }
+.review blockquote { margin: 0; }
+.review blockquote p { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.3; letter-spacing: -0.01em; color: var(--color-ink); hanging-punctuation: first; }
+.review__name { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); }
+
 /* ---------- visit: the close ---------- */
-.visit { padding-block: var(--section-gap-l) var(--section-gap); }
+.visit { padding-block: var(--section-gap) var(--section-gap); }
 .visit__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: center; }
 .visit__text { grid-column: 1 / 6; display: grid; gap: var(--space-xl); justify-items: start; }
 .visit__table { width: 100%; border-collapse: collapse; border-top: var(--rule-hair) solid var(--color-ink); }
@@ -144,7 +164,7 @@ figure { margin: 0; }
   :root { --mast-height: 64px; }
   .mast__links { display: none; }
   .mast__row { grid-template-columns: minmax(0, 1fr) auto; }
-  .mast__mark { font-size: var(--text-lg); }
+  .logo { height: 28px; }
   .hero { min-height: 0; padding-block: var(--space-xl) var(--space-2xl); }
   .hero__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
   .photo--hero { height: auto; aspect-ratio: 4 / 5; }
@@ -154,6 +174,7 @@ figure { margin: 0; }
   .stack__panels { gap: var(--space-2xl); }
   .photo--tall, .photo--wide, .photo--room, .photo--front { min-height: 0; }
   .menu__row { grid-template-columns: minmax(0, 1fr) auto; }
+  .reviews__list { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
   .menu__note { grid-column: 1 / -1; grid-row: 2; }
   .letter__close { font-size: var(--text-2xl); }
 }
