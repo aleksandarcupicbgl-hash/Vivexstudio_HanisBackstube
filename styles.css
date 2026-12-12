@@ -1,8 +1,11 @@
 /* Hallmark · shape: Feature Stack · genre: editorial · theme: Specimen (deal 1/3, seed ckerei-caf-hanis-backstube-seit-6915·f91ebf9b·2026-12-11·r0) · job: visit · draw: 507aae
+ * pages: index.html (hero Stage), sortiment.html (hero Banner, the full menu)
  * hero: Stage · nav: masthead · footer: letter close · imagery: photographs, the owner's own 7, natural · signature: the real counter photographed, its prices read off the shop's own tags
  * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · copy: verbatim (the three Google reviews, supplied by the user) · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: P, a bakery page argues little; it argues with prices, every one off the shop's own tags, set as a menu instead of adjectives */
 /* Hallmark · finish-review: subagent · 7 findings · 5 resolved (maps city, crops, hero spacing, menu track, two heads) · 2 answered: "über 160 Backwaren" and "mit viel Liebe, euer Hanis-Team" are the shop's own chalkboard words; the four-panel rhythm is the Feature Stack's pace */
+/* Hallmark · waive 44c · sortiment.html opens on a Banner page head · the menu page lets the counter with its prices start inside the first screen */
+/* Hallmark · waive 79 · Banner posture on sortiment.html · the space under the Sortiment head is where the counter section begins, a deliberate Banner fold */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -126,7 +129,7 @@ figure { margin: 0; }
 .coffee__note { font-size: var(--text-sm); color: var(--color-paper-3); }
 
 /* ---------- Google reviews ---------- */
-.reviews { padding-block: var(--section-gap) var(--space-xl); }
+.reviews { padding-block: var(--space-2xl) var(--space-xl); }
 .reviews__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-lg); margin-bottom: var(--space-2xl); }
 .reviews__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
 .review { border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-lg); }
@@ -182,4 +185,28 @@ figure { margin: 0; }
   .hero__actions .btn { flex: 1 1 100%; }
   .seg button { flex: 1 1 auto; }
   .seg { width: 100%; }
+}
+
+/* ---------- home: the counter in four tiles ---------- */
+.teaser { padding-block: var(--section-gap) var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
+.teaser__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-lg); margin-bottom: var(--space-2xl); }
+.teaser__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.tile { display: grid; gap: var(--space-xs); color: var(--color-ink); text-decoration: none; }
+.photo--tile { display: block; aspect-ratio: 4 / 5; margin-bottom: var(--space-sm); }
+.tile__name { font-family: var(--font-display); font-size: var(--text-title); letter-spacing: var(--tracking-display); line-height: 1.15; }
+.tile__price { font-family: var(--font-outlier); font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.tile:hover .tile__name { text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.tile:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
+.mast__links a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 0.3em; }
+
+/* ---------- Sortiment: a banner head ---------- */
+.page-head { padding-block: var(--space-3xl) var(--space-2xl); }
+.page-head__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: end; }
+.page-head h1 { grid-column: 1 / 8; max-width: 12ch; }
+.page-head__side { grid-column: 8 / 13; display: grid; gap: var(--space-lg); justify-items: start; }
+
+@media (max-width: 60rem) {
+  .teaser__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
+  .page-head__grid { grid-template-columns: minmax(0, 1fr); }
+  .page-head h1, .page-head__side { grid-column: 1 / -1; }
 }

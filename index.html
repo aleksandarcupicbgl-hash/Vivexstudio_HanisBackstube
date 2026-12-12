@@ -17,11 +17,11 @@
 <header class="mast">
   <div class="container mast__row">
     <nav class="mast__links" aria-label="Bereiche">
-      <a href="#theke">Theke</a>
-      <a href="#brotzeit">Brotzeit</a>
-      <a href="#kaffee">Kaffee</a>
+      <a href="sortiment.html">Sortiment</a>
+      <a href="sortiment.html#kaffee">Kaffee</a>
+      <a href="index.html#rezensionen">Bewertungen</a>
     </nav>
-    <a class="mast__mark" href="#main" aria-label="Hanis Backstube, zum Seitenanfang"><svg class="logo" viewBox="0 0 5280 645" role="img" aria-hidden="true" focusable="false"><g transform="translate(0.000000,645.000000) scale(0.100000,-0.100000)"
+    <a class="mast__mark" href="index.html" aria-label="Hanis Backstube, zur Startseite"><svg class="logo" viewBox="0 0 5280 645" role="img" aria-hidden="true" focusable="false"><g transform="translate(0.000000,645.000000) scale(0.100000,-0.100000)"
 fill="currentColor" stroke="none">
 <path d="M32330 6239 c-250 -14 -669 -88 -880 -155 -25 -8 -121 -37 -215 -65
 -93 -29 -216 -71 -271 -95 -56 -24 -114 -46 -130 -50 -16 -4 -84 -33 -152 -65
@@ -474,7 +474,7 @@ M41450 1929 c-26 -48 -17 -139 25 -244 36 -92 45 -106 120 -182 87 -86 128
 67 -7 0 -18 -9 -24 -21z"/>
 </g>
 </svg></a>
-    <a class="mast__action" href="#besuch">Anfahrt</a>
+    <a class="mast__action" href="index.html#besuch">Anfahrt</a>
   </div>
 </header>
 
@@ -487,7 +487,7 @@ M41450 1929 c-26 -48 -17 -139 25 -244 36 -92 45 -106 120 -182 87 -86 128
         <p class="lead">Bäckerei und Café seit 1997: Brezn, Simit, Croissants, Kuchen und Kaffee.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#besuch">Anfahrt und Öffnungszeiten</a>
-          <a class="btn btn--secondary" href="#theke">Zur Theke</a>
+          <a class="btn btn--secondary" href="sortiment.html">Sortiment und Preise</a>
         </div>
       </div>
       <figure class="hero__visual">
@@ -499,184 +499,42 @@ M41450 1929 c-26 -48 -17 -139 25 -244 36 -92 45 -106 120 -182 87 -86 128
     </div>
   </section>
 
-  <section class="stack" id="theke" aria-labelledby="theke-title">
-    <div class="container stack__grid">
-      <div class="stack__pane">
-        <h2 id="theke-title">Was heute in der Theke liegt</h2>
-        <p class="lead">Von der Schrippe für 65 Cent bis zur Marzipan-Walnuss-Schnitte. Der Plunder wechselt jede Woche.</p>
-        <ol class="stack__index">
-          <li><a href="#brot">Brot und Semmeln</a></li>
-          <li><a href="#suesses">Croissants und Plunder</a></li>
-          <li><a href="#kuchen">Kuchen vom Blech</a></li>
-          <li><a href="#belegtes">Belegte Semmeln</a></li>
-        </ol>
+  <section class="teaser" id="theke" aria-labelledby="teaser-title">
+    <div class="container">
+      <div class="teaser__head">
+        <h2 id="teaser-title">Von der Schrippe bis zum Blechkuchen</h2>
+        <a class="btn btn--secondary" href="sortiment.html">Alle Preise ansehen</a>
       </div>
-
-      <div class="stack__panels">
-        <article class="panel" id="brot" aria-labelledby="brot-title">
-          <div class="photo photo--tall" data-slot="brot" data-alt="Semmeln, Stangen und Simit in der Auslage">
-            <img src="images/brot-semmeln.jpg" width="640" height="800" alt="" loading="lazy" style="object-position: 50% 50%">
-          </div>
-          <h3 id="brot-title">Brot und Semmeln</h3>
-          <dl class="prices">
-            <div><dt>Schrippe</dt><dd>0,65&nbsp;€</dd></div>
-            <div><dt>Mohnsemmel</dt><dd>0,70&nbsp;€</dd></div>
-            <div><dt>Dreikornstange</dt><dd>1,15&nbsp;€</dd></div>
-            <div><dt>Potato dunkel</dt><dd>1,20&nbsp;€</dd></div>
-            <div><dt>Pfefferstange</dt><dd>1,50&nbsp;€</dd></div>
-            <div><dt>Simit</dt><dd>1,70&nbsp;€</dd></div>
-          </dl>
-        </article>
-
-        <article class="panel" id="suesses" aria-labelledby="suesses-title">
-          <div class="photo photo--wide" data-slot="suesses" data-alt="Croissants, Hörnchen und Plunder nebeneinander in der Theke">
-            <img src="images/croissants-plunder.jpg" width="640" height="480" alt="" loading="lazy" style="object-position: 50% 50%">
-          </div>
-          <h3 id="suesses-title">Croissants und Plunder</h3>
-          <dl class="prices">
-            <div><dt>Buttercroissant</dt><dd>1,80&nbsp;€</dd></div>
-            <div><dt>Krapfen</dt><dd>1,70&nbsp;€</dd></div>
-            <div><dt>Schokocroissant</dt><dd>2,30&nbsp;€</dd></div>
-            <div><dt>Pistaziencroissant</dt><dd>2,50&nbsp;€</dd></div>
-            <div><dt>Nutella-Croissant</dt><dd>2,70&nbsp;€</dd></div>
-            <div><dt>Kirschplunder</dt><dd>2,70&nbsp;€</dd></div>
-          </dl>
-        </article>
-
-        <article class="panel" id="kuchen" aria-labelledby="kuchen-title">
-          <div class="photo photo--tall" data-slot="kuchen" data-alt="Blechkuchen in der Kühltheke: Käsekuchen, Apfelschnitte, Rüblischnitte">
-            <img src="images/kuchen-blech.jpg" width="1200" height="1600" alt="" loading="lazy" style="object-position: 50% 74%">
-          </div>
-          <h3 id="kuchen-title">Kuchen vom Blech</h3>
-          <dl class="prices">
-            <div><dt>Käsekuchen mit Frucht</dt><dd>3,50&nbsp;€</dd></div>
-            <div><dt>Schwäbische Apfelschnitte</dt><dd>3,50&nbsp;€</dd></div>
-            <div><dt>Tiramisu</dt><dd>3,80&nbsp;€</dd></div>
-            <div><dt>Regentenschnitte</dt><dd>3,80&nbsp;€</dd></div>
-            <div><dt>Gedeckte Apfelschnitte</dt><dd>3,80&nbsp;€</dd></div>
-            <div><dt>Lübecker Marzipan-Walnuss-Schnitte</dt><dd>3,80&nbsp;€</dd></div>
-          </dl>
-        </article>
-
-        <article class="panel" id="belegtes" aria-labelledby="belegtes-title">
-          <div class="photo photo--tall" data-slot="belegtes" data-alt="Belegte Semmeln, Laugenbrezn und Stangen mit Salat, Ei und Schinken">
-            <img src="images/belegtes.jpg" width="1200" height="1600" alt="" loading="lazy" style="object-position: 50% 66%">
-          </div>
-          <h3 id="belegtes-title">Belegte Semmeln und Stangen</h3>
-          <dl class="prices">
-            <div><dt>Belegte Semmel</dt><dd>2,90&nbsp;€</dd></div>
-            <div><dt>Belegte Körnersemmel</dt><dd>3,20&nbsp;€</dd></div>
-            <div><dt>Camembert-Laugensemmel mit Preiselbeeren</dt><dd>3,50&nbsp;€</dd></div>
-            <div><dt>Schnitzelsemmel</dt><dd>4,90&nbsp;€</dd></div>
-            <div><dt>Dinkel-Gourmet-Stange</dt><dd>4,90&nbsp;€</dd></div>
-            <div><dt>Belegte Käsestange</dt><dd>5,50&nbsp;€</dd></div>
-          </dl>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="brotzeit" id="brotzeit" aria-labelledby="brotzeit-title">
-    <div class="container brotzeit__grid">
-      <div class="brotzeit__head">
-        <h2 id="brotzeit-title">Hanis Brotzeit spezial</h2>
-        <p class="lead">Warm aus der Theke, zum Mitnehmen oder gleich am Tisch.</p>
-      </div>
-      <dl class="menu">
-        <div class="menu__row">
-          <dt>Leberkässemmel</dt>
-          <dd class="menu__note">Klassisch, mit Chili oder von der Pute. Senf süß oder mittelscharf.</dd>
-          <dd class="menu__price">ab 2,60&nbsp;€</dd>
-        </div>
-        <div class="menu__row">
-          <dt>Simit</dt>
-          <dd class="menu__note">Der Sesamring, pur für 1,70&nbsp;€ oder belegt.</dd>
-          <dd class="menu__price">4,50&nbsp;€</dd>
-        </div>
-        <div class="menu__row">
-          <dt>Börek</dt>
-          <dd class="menu__note">Als Stange oder Schnecke, gefüllt mit Feta und Spinat oder Kartoffel.</dd>
-          <dd class="menu__price">ab 2,00&nbsp;€</dd>
-        </div>
-        <div class="menu__row">
-          <dt>Brezn</dt>
-          <dd class="menu__note">Mit Butter, mit Käse oder mit Schnittlauch.</dd>
-          <dd class="menu__price">ab 2,00&nbsp;€</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="room" aria-labelledby="room-title">
-    <div class="container room__grid">
-      <figure class="room__visual">
-        <div class="photo photo--room" data-slot="raum" data-alt="Die Sitzecke: Bank, Marmortische und das Neon-Schild an der Natursteinwand">
-          <img src="images/sitzecke-neon.jpg" width="1200" height="1600" alt="Sitzbank mit zwei runden Marmortischen vor einer Natursteinwand mit leuchtendem Hanis-Backstube-Schild" loading="lazy" style="object-position: 60% 55%">
-        </div>
-      </figure>
-      <div class="room__text">
-        <h2 id="room-title">Drinnen am Marmortisch, draußen auf dem Gehsteig</h2>
-        <p class="lead">Die Sitzbank unter dem Neon-Schild, die Bistrotische vor dem Schaufenster.</p>
-        <dl class="facts">
-          <div><dt>Drinnen</dt><dd>Sitzbank, Marmortische, kalte Getränke aus dem Kühlschrank</dd></div>
-          <div><dt>Draußen</dt><dd>Bistrostühle unter der Markise</dd></div>
-          <div><dt>Zeitungen</dt><dd>Im Ständer am Fenster</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section class="coffee" id="kaffee" aria-labelledby="kaffee-title">
-    <div class="container coffee__grid">
-      <div class="coffee__head">
-        <h2 id="kaffee-title">Il Mio Gusto in der Tasse</h2>
-        <p class="lead">To go zum gleichen Preis. Die Bohnen gibt es auch im Kilo, für 19,90&nbsp;€.</p>
-      </div>
-      <div class="coffee__card" data-switch>
-        <div class="seg" role="tablist" aria-label="Getränke">
-          <button type="button" role="tab" id="tab-kaffee" aria-controls="p-kaffee" aria-selected="true">Kaffee</button>
-          <button type="button" role="tab" id="tab-espresso" aria-controls="p-espresso" aria-selected="false" tabindex="-1">Espresso</button>
-          <button type="button" role="tab" id="tab-chai" aria-controls="p-chai" aria-selected="false" tabindex="-1">Chai, Matcha, Tee</button>
-        </div>
-
-        <div class="tabpanel" role="tabpanel" id="p-kaffee" aria-labelledby="tab-kaffee">
-          <table class="drinks">
-            <thead><tr><th scope="col">Kaffee</th><th scope="col" class="num">Klein, 0,2&nbsp;l</th><th scope="col" class="num">Groß, 0,3&nbsp;l</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Kaffee</th><td class="num">2,50&nbsp;€</td><td class="num">2,90&nbsp;€</td></tr>
-              <tr><th scope="row">Cappuccino</th><td class="num">2,80&nbsp;€</td><td class="num">3,20&nbsp;€</td></tr>
-              <tr><th scope="row">Milchkaffee</th><td class="num">2,80&nbsp;€</td><td class="num">3,20&nbsp;€</td></tr>
-              <tr><th scope="row">Latte Macchiato</th><td class="num"></td><td class="num">3,20&nbsp;€</td></tr>
-              <tr><th scope="row">Heiße Schokolade</th><td class="num"></td><td class="num">3,50&nbsp;€</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="tabpanel" role="tabpanel" id="p-espresso" aria-labelledby="tab-espresso">
-          <table class="drinks">
-            <thead><tr><th scope="col">Espresso</th><th scope="col" class="num" colspan="2">Preis</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Espresso</th><td class="num" colspan="2">1,90&nbsp;€</td></tr>
-              <tr><th scope="row">Espresso macchiato</th><td class="num" colspan="2">2,00&nbsp;€</td></tr>
-              <tr><th scope="row">Espresso doppio</th><td class="num" colspan="2">3,30&nbsp;€</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="tabpanel" role="tabpanel" id="p-chai" aria-labelledby="tab-chai">
-          <table class="drinks">
-            <thead><tr><th scope="col">Chai, Matcha, Tee</th><th scope="col" class="num" colspan="2">0,3&nbsp;l</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Tee, verschiedene Sorten</th><td class="num" colspan="2">2,50&nbsp;€</td></tr>
-              <tr><th scope="row">Chai Latte</th><td class="num" colspan="2">3,50&nbsp;€</td></tr>
-              <tr><th scope="row">Chai Latte mit einem Schuss Espresso</th><td class="num" colspan="2">4,50&nbsp;€</td></tr>
-              <tr><th scope="row">Matcha</th><td class="num" colspan="2">4,50&nbsp;€</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <p class="coffee__note">Mit Hafer-, Mandel- oder Sojamilch 30 Cent mehr, entkoffeiniert ebenso.</p>
-      </div>
+      <ul class="teaser__grid">
+        <li>
+          <a class="tile" href="sortiment.html#brot">
+            <span class="photo photo--tile" data-slot="tile-brot" data-alt="Semmeln, Stangen und Simit"><img src="images/brot-semmeln.jpg" width="640" height="800" alt="" loading="lazy" style="object-position: 50% 50%"></span>
+            <span class="tile__name">Brot und Semmeln</span>
+            <span class="tile__price">ab 0,65&nbsp;€</span>
+          </a>
+        </li>
+        <li>
+          <a class="tile" href="sortiment.html#suesses">
+            <span class="photo photo--tile" data-slot="tile-suesses" data-alt="Croissants, Hörnchen und Plunder"><img src="images/croissants-plunder.jpg" width="640" height="480" alt="" loading="lazy" style="object-position: 50% 50%"></span>
+            <span class="tile__name">Croissants und Plunder</span>
+            <span class="tile__price">ab 1,70&nbsp;€</span>
+          </a>
+        </li>
+        <li>
+          <a class="tile" href="sortiment.html#kuchen">
+            <span class="photo photo--tile" data-slot="tile-kuchen" data-alt="Blechkuchen in der Kühltheke"><img src="images/kuchen-blech.jpg" width="1200" height="1600" alt="" loading="lazy" style="object-position: 50% 74%"></span>
+            <span class="tile__name">Kuchen vom Blech</span>
+            <span class="tile__price">ab 3,50&nbsp;€</span>
+          </a>
+        </li>
+        <li>
+          <a class="tile" href="sortiment.html#belegtes">
+            <span class="photo photo--tile" data-slot="tile-belegtes" data-alt="Belegte Semmeln und Stangen"><img src="images/belegtes.jpg" width="1200" height="1600" alt="" loading="lazy" style="object-position: 50% 66%"></span>
+            <span class="tile__name">Belegte Semmeln</span>
+            <span class="tile__price">ab 2,90&nbsp;€</span>
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -746,9 +604,9 @@ M41450 1929 c-26 -48 -17 -139 25 -244 36 -92 45 -106 120 -182 87 -86 128
     <div class="letter__meta">
       <p>Hanis Backstube, seit 1997</p>
       <nav class="letter__links" aria-label="Seitenende">
-        <a href="#theke">Theke</a>
-        <a href="#kaffee">Kaffee</a>
-        <a href="#besuch">Anfahrt</a>
+        <a href="index.html">Start</a>
+        <a href="sortiment.html">Sortiment und Preise</a>
+        <a href="index.html#besuch">Anfahrt</a>
       </nav>
     </div>
   </div>
