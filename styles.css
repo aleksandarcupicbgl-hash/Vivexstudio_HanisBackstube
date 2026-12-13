@@ -76,13 +76,17 @@ figure { margin: 0; }
 .hero__toggle { min-height: 44px; padding: 0 var(--space-md); border: var(--rule-hair) solid color-mix(in oklch, var(--color-paper) 60%, transparent); border-radius: var(--radius-card); background: color-mix(in oklch, var(--color-ink) 40%, transparent); color: var(--color-paper); font: 500 var(--text-sm)/1 var(--font-body); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out); }
 .hero__toggle:hover { background: color-mix(in oklch, var(--color-ink) 70%, transparent); }
 html:not(.js) .hero__toggle { display: none; }
-@keyframes hero-slide { 0% { opacity: 0; } 5% { opacity: 1; } 25% { opacity: 1; } 30% { opacity: 0; } 100% { opacity: 0; } }
+/* one 12s timeline, no delays: each photo owns exactly 3s, crossfades centred on the 3s marks */
+@keyframes hero-slide-1 { 0% { opacity: 1; } 23.333% { opacity: 1; } 26.667% { opacity: 0; } 98.333% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes hero-slide-2 { 0% { opacity: 0; } 23.333% { opacity: 0; } 26.667% { opacity: 1; } 48.333% { opacity: 1; } 51.667% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes hero-slide-3 { 0% { opacity: 0; } 48.333% { opacity: 0; } 51.667% { opacity: 1; } 73.333% { opacity: 1; } 76.667% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes hero-slide-4 { 0% { opacity: 0; } 73.333% { opacity: 0; } 76.667% { opacity: 1; } 98.333% { opacity: 1; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: no-preference) {
-  .hero__slide { z-index: 1; animation: hero-slide 12s var(--ease-in-out) infinite both; }
-  .hero__slide:nth-child(1) { animation-delay: -0.6s; }
-  .hero__slide:nth-child(2) { animation-delay: 2.4s; }
-  .hero__slide:nth-child(3) { animation-delay: 5.4s; }
-  .hero__slide:nth-child(4) { animation-delay: 8.4s; }
+  .hero .hero__slide { z-index: 1; animation-duration: 12s; animation-timing-function: var(--ease-in-out); animation-iteration-count: infinite; animation-fill-mode: both; animation-delay: 0s; }
+  .hero .hero__slide:nth-child(1) { animation-name: hero-slide-1; }
+  .hero .hero__slide:nth-child(2) { animation-name: hero-slide-2; }
+  .hero .hero__slide:nth-child(3) { animation-name: hero-slide-3; }
+  .hero .hero__slide:nth-child(4) { animation-name: hero-slide-4; }
   .hero.is-paused .hero__slide { animation-play-state: paused; }
 }
 @media (prefers-reduced-motion: reduce) { .hero__toggle { display: none; } }
