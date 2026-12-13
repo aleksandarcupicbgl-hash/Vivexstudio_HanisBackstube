@@ -1,6 +1,6 @@
 /* Hallmark · shape: Feature Stack · genre: editorial · theme: Specimen (deal 1/3, seed ckerei-caf-hanis-backstube-seit-6915·f91ebf9b·2026-12-11·r0) · job: visit · draw: 507aae
  * pages: index.html (hero Poster, a 4-photo slideshow at 3s each, pause control), sortiment.html (hero Banner, the full menu)
- * hero: Poster · nav: masthead · footer: letter close · imagery: photographs, the owner's own 10, natural · signature: the real counter photographed, its prices read off the shop's own tags
+ * hero: Poster · nav: masthead · footer: letter close · imagery: photographs, the owner's own 4 edited photos only (hero slideshow, crops for the counter), natural · signature: the real counter photographed, its prices read off the shop's own tags
  * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · copy: verbatim (the three Google reviews, supplied by the user) · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: P, a bakery page argues little; it argues with prices, every one off the shop's own tags, set as a menu instead of adjectives */
 /* Hallmark · finish-review: subagent · 7 findings · 5 resolved (maps city, crops, hero spacing, menu track, two heads) · 2 answered: "über 160 Backwaren" and "mit viel Liebe, euer Hanis-Team" are the shop's own chalkboard words; the four-panel rhythm is the Feature Stack's pace */
@@ -166,7 +166,7 @@ html:not(.js) .hero__toggle { display: none; }
 .visit__table th { width: 9rem; font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
 .visit__table td { font-size: var(--text-lead); }
 .visit__visual { grid-column: 7 / 13; }
-.photo--front { aspect-ratio: 43 / 41; min-height: 440px; width: 100%; }
+.photo--front { aspect-ratio: 1095 / 768; min-height: 440px; width: 100%; }
 
 /* ---------- footer: letter close ---------- */
 .letter { padding-block: var(--space-3xl) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-ink); }
@@ -205,9 +205,9 @@ html:not(.js) .hero__toggle { display: none; }
 /* ---------- home: the counter in four tiles ---------- */
 .teaser { padding-block: var(--section-gap) var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
 .teaser__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-lg); margin-bottom: var(--space-2xl); }
-.teaser__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.teaser__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
 .tile { display: grid; gap: var(--space-xs); color: var(--color-ink); text-decoration: none; }
-.photo--tile { display: block; aspect-ratio: 4 / 5; margin-bottom: var(--space-sm); }
+.photo--tile { display: block; aspect-ratio: 4 / 3; margin-bottom: var(--space-sm); }
 .tile__name { font-family: var(--font-display); font-size: var(--text-title); letter-spacing: var(--tracking-display); line-height: 1.15; }
 .tile__price { font-family: var(--font-outlier); font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; }
 .tile:hover .tile__name { text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
